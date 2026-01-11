@@ -1,0 +1,18 @@
+[project]
+name = "vlm-webcam"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "aib",email = "aibagay@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "opencv-python (>=4.12.0.88,<5.0.0.0)",
+    "ollama (>=0.6.1,<0.7.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
